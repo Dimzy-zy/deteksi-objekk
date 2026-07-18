@@ -1,0 +1,237 @@
+/* Reset & Font Overrides */
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F7F3EC !important; /* Krem / Off-white background */
+    color: #2C3547 !important; /* Dark Navy text */
+}
+
+/* Hide Default Streamlit Elements */
+[data-testid="stHeader"] {
+    display: none !important;
+}
+footer {
+    display: none !important;
+}
+#MainMenu {
+    display: none !important;
+}
+[data-testid="stSidebar"] {
+    display: none !important;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    color: #2C3547 !important;
+    font-weight: 600;
+}
+
+/* Navbar Custom Styling (if options menu styled or custom html) */
+.nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Custom Cards */
+.custom-card {
+    background-color: #ffffff;
+    border: 1px solid #D8BFA0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(44, 53, 71, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(74, 90, 120, 0.08);
+}
+
+.custom-card-title {
+    color: #4A5A78;
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.custom-card-icon {
+    font-size: 1.5rem;
+    color: #C8A878; /* Secondary Coklat */
+}
+
+/* Stepper (Workflow) list */
+.workflow-step {
+    position: relative;
+    padding-left: 3rem;
+    margin-bottom: 1.5rem;
+}
+.workflow-step::before {
+    content: attr(data-step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2.2rem;
+    height: 2.2rem;
+    background-color: #4A5A78;
+    color: #F7F3EC;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Gradient CTA Buttons */
+.btn-gradient {
+    background: linear-gradient(135deg, #4A5A78, #C8A878);
+    border: none;
+    color: #ffffff !important;
+    padding: 0.6rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(74, 90, 120, 0.2);
+}
+.btn-gradient:hover {
+    background: linear-gradient(135deg, #3a475e, #b89868);
+    transform: scale(1.02);
+    box-shadow: 0 6px 15px rgba(74, 90, 120, 0.3);
+}
+
+/* Badges for Detections */
+.badge-vehicle {
+    background-color: #4A5A78 !important; /* Navy */
+    color: #ffffff !important;
+}
+.badge-animal {
+    background-color: #C8A878 !important; /* Coklat */
+    color: #2C3547 !important;
+}
+.badge-person {
+    background-color: #D8BFA0 !important; /* Coklat hangat */
+    color: #2C3547 !important;
+}
+.badge-other {
+    background-color: #5C6E91 !important; /* Navy muda */
+    color: #ffffff !important;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #2C3547 0%, #4A5A78 100%);
+    color: #F7F3EC;
+    padding: 4rem 2rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(44, 53, 71, 0.15);
+}
+.hero-banner h1 {
+    color: #F7F3EC !important;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.hero-banner p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem auto;
+    opacity: 0.9;
+}
+
+/* File Upload Customization */
+[data-testid="stFileUploader"] {
+    background-color: #ffffff;
+    border: 2px dashed #C8A878;
+    border-radius: 12px;
+    padding: 1rem;
+    transition: border-color 0.3s ease;
+}
+[data-testid="stFileUploader"]:hover {
+    border-color: #4A5A78;
+}
+
+/* Table Styling Override */
+.dataframe {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+.dataframe th {
+    background-color: #4A5A78 !important;
+    color: white !important;
+    padding: 8px 12px !important;
+}
+.dataframe td {
+    padding: 8px 12px !important;
+    border-bottom: 1px solid #D8BFA0 !important;
+}
+
+/* Footer style */
+.custom-footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid #D8BFA0;
+    color: #5C6E91;
+    font-size: 0.9rem;
+}
+
+/* Custom Accordion / FAQ styling using details & summary */
+.faq-item {
+    border: 1px solid #D8BFA0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+.faq-item[open] {
+    box-shadow: 0 4px 10px rgba(74, 90, 120, 0.05);
+}
+.faq-question {
+    padding: 15px 20px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    color: #2C3547;
+    cursor: pointer;
+    background-color: #ffffff;
+    user-select: none;
+    transition: background-color 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.faq-question:hover {
+    background-color: #F7F3EC;
+}
+.faq-question::-webkit-details-marker {
+    display: none; /* Hide default marker */
+}
+.faq-question::after {
+    content: '\F282'; /* Bootstrap icons down chevron code */
+    font-family: 'bootstrap-icons';
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #C8A878;
+    transition: transform 0.2s ease;
+}
+.faq-item[open] .faq-question::after {
+    transform: rotate(180deg);
+}
+.faq-answer {
+    padding: 15px 20px;
+    background-color: #F7F3EC;
+    color: #2C3547;
+    border-top: 1px solid #D8BFA0;
+    line-height: 1.6;
+}
+
