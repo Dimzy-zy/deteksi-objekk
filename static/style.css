@@ -147,10 +147,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* File Upload Customization */
+[data-testid="stFileUploader"],
+[data-testid="stFileUploader"] > section,
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #ffffff !important;
+    border-radius: 12px !important;
+}
 [data-testid="stFileUploader"] {
-    background-color: #ffffff;
     border: 2px dashed #C8A878;
-    border-radius: 12px;
     padding: 1rem;
     transition: border-color 0.3s ease;
 }
@@ -166,13 +170,49 @@ h1, h2, h3, h4, h5, h6 {
     overflow: hidden !important;
 }
 .dataframe th {
-    background-color: #4A5A78 !important;
-    color: white !important;
+    background-color: #C8A878 !important; /* Coklat Muda */
+    color: #2C3547 !important; /* Dark Navy */
     padding: 8px 12px !important;
 }
 .dataframe td {
     padding: 8px 12px !important;
     border-bottom: 1px solid #D8BFA0 !important;
+    background-color: #ffffff !important;
+    color: #2C3547 !important;
+}
+
+/* Streamlit Buttons Custom Styling (Coklat Muda) */
+div.stButton > button, 
+div.stDownloadButton > button {
+    background-color: #C8A878 !important; /* Coklat Muda */
+    color: #2C3547 !important; /* Dark Navy */
+    border: 1px solid #C8A878 !important;
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+    font-family: 'Poppins', sans-serif !important;
+    padding: 0.5rem 1.5rem !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 6px rgba(200, 168, 120, 0.1) !important;
+}
+
+div.stButton > button:hover, 
+div.stDownloadButton > button:hover {
+    background-color: #D8BFA0 !important; /* Slightly lighter Coklat */
+    border-color: #D8BFA0 !important;
+    color: #2C3547 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 12px rgba(200, 168, 120, 0.2) !important;
+}
+
+div.stButton > button:active, 
+div.stDownloadButton > button:active,
+div.stButton > button:focus, 
+div.stDownloadButton > button:focus {
+    background-color: #C8A878 !important;
+    border-color: #4A5A78 !important;
+    color: #2C3547 !important;
+    outline: none !important;
+    box-shadow: none !important;
 }
 
 /* Footer style */
@@ -234,4 +274,85 @@ h1, h2, h3, h4, h5, h6 {
     border-top: 1px solid #D8BFA0;
     line-height: 1.6;
 }
+
+/* Mobile Responsiveness & Media Queries */
+@media (max-width: 768px) {
+    /* Navbar styling adjustments for small screens */
+    .nav-link {
+        padding: 8px 4px !important;
+    }
+    .nav-link span {
+        font-size: 11px !important;
+    }
+    .nav-link i {
+        font-size: 13px !important;
+        margin-right: 2px !important;
+    }
+    
+    /* Hero Banner padding & size reduction */
+    .hero-banner {
+        padding: 2.5rem 1rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+    .hero-banner h1 {
+        font-size: 1.8rem !important;
+    }
+    .hero-banner p {
+        font-size: 0.95rem !important;
+    }
+    
+    /* Responsive custom card margins and padding */
+    .custom-card {
+        padding: 1.2rem !important;
+        margin-bottom: 1rem !important;
+    }
+    
+    /* Adjust Details FAQ padding on mobile */
+    .faq-question {
+        padding: 12px 15px !important;
+        font-size: 0.9rem !important;
+    }
+    .faq-answer {
+        padding: 12px 15px !important;
+        font-size: 0.85rem !important;
+    }
+    
+    /* Ensure videos and camera streams scale correctly */
+    video, .element-container iframe {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+    
+    /* Tighter tables on mobile */
+    .dataframe th, .dataframe td {
+        padding: 6px 8px !important;
+        font-size: 12px !important;
+    }
+    
+    /* Smaller buttons on mobile/tablet */
+    div.stButton > button, 
+    div.stDownloadButton > button {
+        padding: 0.4rem 0.8rem !important;
+        font-size: 13px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    /* Hide navbar icons completely on very small screens to fit all 5 options horizontally */
+    .nav-link i {
+        display: none !important;
+    }
+    .nav-link span {
+        font-size: 10px !important;
+    }
+    
+    /* Compact buttons on very small phone screens */
+    div.stButton > button, 
+    div.stDownloadButton > button {
+        padding: 0.35rem 0.6rem !important;
+        font-size: 11px !important;
+    }
+}
+
+
 
