@@ -1,358 +1,408 @@
 /* Reset & Font Overrides */
-html, body, [data-testid="stAppViewContainer"] {
-    font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: #F7F3EC !important; /* Krem / Off-white background */
-    color: #2C3547 !important; /* Dark Navy text */
+html,
+body,
+[data-testid="stAppViewContainer"] {
+  font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #F7F3EC !important;
+  /* Krem / Off-white background */
+  color: #2C3547 !important;
+  /* Dark Navy text */
 }
 
 /* Hide Default Streamlit Elements */
 [data-testid="stHeader"] {
-    display: none !important;
+  display: none !important;
 }
+
 footer {
-    display: none !important;
+  display: none !important;
 }
+
 #MainMenu {
-    display: none !important;
+  display: none !important;
 }
+
 [data-testid="stSidebar"] {
-    display: none !important;
+  display: none !important;
 }
 
 /* Typography */
-h1, h2, h3, h4, h5, h6 {
-    font-family: 'Poppins', sans-serif;
-    color: #2C3547 !important;
-    font-weight: 600;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Poppins', sans-serif;
+  color: #2C3547 !important;
+  font-weight: 600;
 }
 
 /* Navbar Custom Styling (if options menu styled or custom html) */
 .nav-link {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 500;
-    transition: all 0.2s ease-in-out;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
 }
 
 /* Custom Cards */
 .custom-card {
-    background-color: #ffffff;
-    border: 1px solid #D8BFA0;
-    border-radius: 12px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 6px rgba(44, 53, 71, 0.04);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    margin-bottom: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #D8BFA0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(44, 53, 71, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1.5rem;
 }
+
 .custom-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 20px rgba(74, 90, 120, 0.08);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(74, 90, 120, 0.08);
 }
 
 .custom-card-title {
-    color: #4A5A78;
-    font-size: 1.25rem;
-    margin-bottom: 0.75rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
+  color: #4A5A78;
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .custom-card-icon {
-    font-size: 1.5rem;
-    color: #C8A878; /* Secondary Coklat */
+  font-size: 1.5rem;
+  color: #C8A878;
+  /* Secondary Coklat */
 }
 
 /* Stepper (Workflow) list */
 .workflow-step {
-    position: relative;
-    padding-left: 3rem;
-    margin-bottom: 1.5rem;
+  position: relative;
+  padding-left: 3rem;
+  margin-bottom: 1.5rem;
 }
+
 .workflow-step::before {
-    content: attr(data-step);
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 2.2rem;
-    height: 2.2rem;
-    background-color: #4A5A78;
-    color: #F7F3EC;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: bold;
-    font-size: 1rem;
+  content: attr(data-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.2rem;
+  height: 2.2rem;
+  background-color: #4A5A78;
+  color: #F7F3EC;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1rem;
 }
 
 /* Gradient CTA Buttons */
 .btn-gradient {
-    background: linear-gradient(135deg, #4A5A78, #C8A878);
-    border: none;
-    color: #ffffff !important;
-    padding: 0.6rem 1.5rem;
-    border-radius: 8px;
-    font-weight: 500;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 10px rgba(74, 90, 120, 0.2);
+  background: linear-gradient(135deg, #4A5A78, #C8A878);
+  border: none;
+  color: #ffffff !important;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(74, 90, 120, 0.2);
 }
+
 .btn-gradient:hover {
-    background: linear-gradient(135deg, #3a475e, #b89868);
-    transform: scale(1.02);
-    box-shadow: 0 6px 15px rgba(74, 90, 120, 0.3);
+  background: linear-gradient(135deg, #3a475e, #b89868);
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(74, 90, 120, 0.3);
 }
 
 /* Badges for Detections */
 .badge-vehicle {
-    background-color: #4A5A78 !important; /* Navy */
-    color: #ffffff !important;
+  background-color: #4A5A78 !important;
+  /* Navy */
+  color: #ffffff !important;
 }
+
 .badge-animal {
-    background-color: #C8A878 !important; /* Coklat */
-    color: #2C3547 !important;
+  background-color: #C8A878 !important;
+  /* Coklat */
+  color: #2C3547 !important;
 }
+
 .badge-person {
-    background-color: #D8BFA0 !important; /* Coklat hangat */
-    color: #2C3547 !important;
+  background-color: #D8BFA0 !important;
+  /* Coklat hangat */
+  color: #2C3547 !important;
 }
+
 .badge-other {
-    background-color: #5C6E91 !important; /* Navy muda */
-    color: #ffffff !important;
+  background-color: #5C6E91 !important;
+  /* Navy muda */
+  color: #ffffff !important;
 }
 
 /* Hero Banner */
 .hero-banner {
-    background: linear-gradient(135deg, #2C3547 0%, #4A5A78 100%);
-    color: #F7F3EC;
-    padding: 4rem 2rem;
-    border-radius: 16px;
-    margin-bottom: 2rem;
-    text-align: center;
-    box-shadow: 0 10px 30px rgba(44, 53, 71, 0.15);
+  background: linear-gradient(135deg, #2C3547 0%, #4A5A78 100%);
+  color: #F7F3EC;
+  padding: 4rem 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(44, 53, 71, 0.15);
 }
+
 .hero-banner h1 {
-    color: #F7F3EC !important;
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
+  color: #F7F3EC !important;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
 }
+
 .hero-banner p {
-    font-size: 1.15rem;
-    max-width: 700px;
-    margin: 0 auto 1.5rem auto;
-    opacity: 0.9;
+  font-size: 1.15rem;
+  max-width: 700px;
+  margin: 0 auto 1.5rem auto;
+  opacity: 0.9;
 }
 
 /* File Upload Customization */
 [data-testid="stFileUploader"],
-[data-testid="stFileUploader"] > section,
+[data-testid="stFileUploader"]>section,
 [data-testid="stFileUploaderDropzone"] {
-    background-color: #ffffff !important;
-    border-radius: 12px !important;
+  background-color: #ffffff !important;
+  border-radius: 12px !important;
 }
+
 [data-testid="stFileUploader"] {
-    border: 2px dashed #C8A878;
-    padding: 1rem;
-    transition: border-color 0.3s ease;
+  border: 2px dashed #C8A878;
+  padding: 1rem;
+  transition: border-color 0.3s ease;
 }
+
 [data-testid="stFileUploader"]:hover {
-    border-color: #4A5A78;
+  border-color: #4A5A78;
 }
 
 /* Table Styling Override */
 .dataframe {
-    width: 100% !important;
-    border-collapse: collapse !important;
-    border-radius: 8px !important;
-    overflow: hidden !important;
+  width: 100% !important;
+  border-collapse: collapse !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
 }
+
 .dataframe th {
-    background-color: #C8A878 !important; /* Coklat Muda */
-    color: #2C3547 !important; /* Dark Navy */
-    padding: 8px 12px !important;
+  background-color: #C8A878 !important;
+  /* Coklat Muda */
+  color: #2C3547 !important;
+  /* Dark Navy */
+  padding: 8px 12px !important;
 }
+
 .dataframe td {
-    padding: 8px 12px !important;
-    border-bottom: 1px solid #D8BFA0 !important;
-    background-color: #ffffff !important;
-    color: #2C3547 !important;
+  padding: 8px 12px !important;
+  border-bottom: 1px solid #D8BFA0 !important;
+  background-color: #ffffff !important;
+  color: #2C3547 !important;
 }
 
 /* Streamlit Buttons Custom Styling (Coklat Muda) */
-div.stButton > button, 
-div.stDownloadButton > button {
-    background-color: #C8A878 !important; /* Coklat Muda */
-    color: #2C3547 !important; /* Dark Navy */
-    border: 1px solid #C8A878 !important;
-    border-radius: 8px !important;
-    font-weight: 500 !important;
-    font-family: 'Poppins', sans-serif !important;
-    padding: 0.5rem 1.5rem !important;
-    transition: all 0.3s ease !important;
-    box-shadow: 0 4px 6px rgba(200, 168, 120, 0.1) !important;
+div.stButton>button,
+div.stDownloadButton>button {
+  background-color: #C8A878 !important;
+  /* Coklat Muda */
+  color: #2C3547 !important;
+  /* Dark Navy */
+  border: 1px solid #C8A878 !important;
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  font-family: 'Poppins', sans-serif !important;
+  padding: 0.5rem 1.5rem !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 6px rgba(200, 168, 120, 0.1) !important;
 }
 
-div.stButton > button:hover, 
-div.stDownloadButton > button:hover {
-    background-color: #D8BFA0 !important; /* Slightly lighter Coklat */
-    border-color: #D8BFA0 !important;
-    color: #2C3547 !important;
-    transform: translateY(-2px) !important;
-    box-shadow: 0 6px 12px rgba(200, 168, 120, 0.2) !important;
+div.stButton>button:hover,
+div.stDownloadButton>button:hover {
+  background-color: #D8BFA0 !important;
+  /* Slightly lighter Coklat */
+  border-color: #D8BFA0 !important;
+  color: #2C3547 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 12px rgba(200, 168, 120, 0.2) !important;
 }
 
-div.stButton > button:active, 
-div.stDownloadButton > button:active,
-div.stButton > button:focus, 
-div.stDownloadButton > button:focus {
-    background-color: #C8A878 !important;
-    border-color: #4A5A78 !important;
-    color: #2C3547 !important;
-    outline: none !important;
-    box-shadow: none !important;
+div.stButton>button:active,
+div.stDownloadButton>button:active,
+div.stButton>button:focus,
+div.stDownloadButton>button:focus {
+  background-color: #C8A878 !important;
+  border-color: #4A5A78 !important;
+  color: #2C3547 !important;
+  outline: none !important;
+  box-shadow: none !important;
 }
 
 /* Footer style */
 .custom-footer {
-    text-align: center;
-    margin-top: 3rem;
-    padding: 1.5rem 0;
-    border-top: 1px solid #D8BFA0;
-    color: #5C6E91;
-    font-size: 0.9rem;
+  text-align: center;
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid #D8BFA0;
+  color: #5C6E91;
+  font-size: 0.9rem;
 }
 
 /* Custom Accordion / FAQ styling using details & summary */
 .faq-item {
-    border: 1px solid #D8BFA0;
-    border-radius: 8px;
-    margin-bottom: 12px;
-    background-color: #ffffff;
-    overflow: hidden;
-    transition: box-shadow 0.3s ease;
+  border: 1px solid #D8BFA0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
 }
+
 .faq-item[open] {
-    box-shadow: 0 4px 10px rgba(74, 90, 120, 0.05);
+  box-shadow: 0 4px 10px rgba(74, 90, 120, 0.05);
 }
+
 .faq-question {
-    padding: 15px 20px;
-    font-weight: 500;
-    font-family: 'Poppins', sans-serif;
-    color: #2C3547;
-    cursor: pointer;
-    background-color: #ffffff;
-    user-select: none;
-    transition: background-color 0.2s ease;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  padding: 15px 20px;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  color: #2C3547;
+  cursor: pointer;
+  background-color: #ffffff;
+  user-select: none;
+  transition: background-color 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
+
 .faq-question:hover {
-    background-color: #F7F3EC;
+  background-color: #F7F3EC;
 }
+
 .faq-question::-webkit-details-marker {
-    display: none; /* Hide default marker */
+  display: none;
+  /* Hide default marker */
 }
+
 .faq-question::after {
-    content: '\F282'; /* Bootstrap icons down chevron code */
-    font-family: 'bootstrap-icons';
-    font-weight: bold;
-    font-size: 0.95rem;
-    color: #C8A878;
-    transition: transform 0.2s ease;
+  content: '\F282';
+  /* Bootstrap icons down chevron code */
+  font-family: 'bootstrap-icons';
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #C8A878;
+  transition: transform 0.2s ease;
 }
+
 .faq-item[open] .faq-question::after {
-    transform: rotate(180deg);
+  transform: rotate(180deg);
 }
+
 .faq-answer {
-    padding: 15px 20px;
-    background-color: #F7F3EC;
-    color: #2C3547;
-    border-top: 1px solid #D8BFA0;
-    line-height: 1.6;
+  padding: 15px 20px;
+  background-color: #F7F3EC;
+  color: #2C3547;
+  border-top: 1px solid #D8BFA0;
+  line-height: 1.6;
 }
 
 /* Mobile Responsiveness & Media Queries */
 @media (max-width: 768px) {
-    /* Navbar styling adjustments for small screens */
-    .nav-link {
-        padding: 8px 4px !important;
-    }
-    .nav-link span {
-        font-size: 11px !important;
-    }
-    .nav-link i {
-        font-size: 13px !important;
-        margin-right: 2px !important;
-    }
-    
-    /* Hero Banner padding & size reduction */
-    .hero-banner {
-        padding: 2.5rem 1rem !important;
-        margin-bottom: 1.5rem !important;
-    }
-    .hero-banner h1 {
-        font-size: 1.8rem !important;
-    }
-    .hero-banner p {
-        font-size: 0.95rem !important;
-    }
-    
-    /* Responsive custom card margins and padding */
-    .custom-card {
-        padding: 1.2rem !important;
-        margin-bottom: 1rem !important;
-    }
-    
-    /* Adjust Details FAQ padding on mobile */
-    .faq-question {
-        padding: 12px 15px !important;
-        font-size: 0.9rem !important;
-    }
-    .faq-answer {
-        padding: 12px 15px !important;
-        font-size: 0.85rem !important;
-    }
-    
-    /* Ensure videos and camera streams scale correctly */
-    video, .element-container iframe {
-        max-width: 100% !important;
-        height: auto !important;
-    }
-    
-    /* Tighter tables on mobile */
-    .dataframe th, .dataframe td {
-        padding: 6px 8px !important;
-        font-size: 12px !important;
-    }
-    
-    /* Smaller buttons on mobile/tablet */
-    div.stButton > button, 
-    div.stDownloadButton > button {
-        padding: 0.4rem 0.8rem !important;
-        font-size: 13px !important;
-    }
+
+  /* Navbar styling adjustments for small screens */
+  .nav-link {
+    padding: 8px 4px !important;
+  }
+
+  .nav-link span {
+    font-size: 11px !important;
+  }
+
+  .nav-link i {
+    font-size: 13px !important;
+    margin-right: 2px !important;
+  }
+
+  /* Hero Banner padding & size reduction */
+  .hero-banner {
+    padding: 2.5rem 1rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .hero-banner h1 {
+    font-size: 1.8rem !important;
+  }
+
+  .hero-banner p {
+    font-size: 0.95rem !important;
+  }
+
+  /* Responsive custom card margins and padding */
+  .custom-card {
+    padding: 1.2rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  /* Adjust Details FAQ padding on mobile */
+  .faq-question {
+    padding: 12px 15px !important;
+    font-size: 0.9rem !important;
+  }
+
+  .faq-answer {
+    padding: 12px 15px !important;
+    font-size: 0.85rem !important;
+  }
+
+  /* Ensure videos and camera streams scale correctly */
+  video,
+  .element-container iframe {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Tighter tables on mobile */
+  .dataframe th,
+  .dataframe td {
+    padding: 6px 8px !important;
+    font-size: 12px !important;
+  }
+
+  /* Smaller buttons on mobile/tablet */
+  div.stButton>button,
+  div.stDownloadButton>button {
+    padding: 0.4rem 0.8rem !important;
+    font-size: 13px !important;
+  }
 }
 
 @media (max-width: 576px) {
-    /* Hide navbar icons completely on very small screens to fit all 5 options horizontally */
-    .nav-link i {
-        display: none !important;
-    }
-    .nav-link span {
-        font-size: 10px !important;
-    }
-    
-    /* Compact buttons on very small phone screens */
-    div.stButton > button, 
-    div.stDownloadButton > button {
-        padding: 0.35rem 0.6rem !important;
-        font-size: 11px !important;
-    }
+
+  /* Hide navbar icons completely on very small screens to fit all 5 options horizontally */
+  .nav-link i {
+    display: none !important;
+  }
+
+  .nav-link span {
+    font-size: 10px !important;
+  }
+
+  /* Compact buttons on very small phone screens */
+  div.stButton>button,
+  div.stDownloadButton>button {
+    padding: 0.35rem 0.6rem !important;
+    font-size: 11px !important;
+  }
 }
-
-
-

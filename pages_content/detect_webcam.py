@@ -3,9 +3,17 @@ import time
 from streamlit_webrtc import webrtc_streamer, RTCConfiguration, WebRtcMode
 from utils.webrtc_processor import YOLOVideoProcessor
 
-# Public Google STUN servers for NAT traversal (important for Streamlit Cloud deployment)
+# Public Google, Mozilla, and Twilio STUN servers for NAT traversal (important for Streamlit Cloud deployment)
 RTC_CONFIG = RTCConfiguration(
-    {"iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]}
+    {
+        "iceServers": [
+            {"urls": ["stun:stun.l.google.com:19302"]},
+            {"urls": ["stun:stun1.l.google.com:19302"]},
+            {"urls": ["stun:stun2.l.google.com:19302"]},
+            {"urls": ["stun:stun.services.mozilla.com"]},
+            {"urls": ["stun:global.stun.twilio.com:3478"]}
+        ]
+    }
 )
 
 def show_detect_webcam(detector):
@@ -46,14 +54,10 @@ def show_detect_webcam(detector):
             st.session_state.webrtc_key = f"webcam-stream-{st.session_state.camera_facing}-{int(time.time())}"
             st.rerun()
             
-    # Set constraints based on facing mode
+    # Set constraints based on facing mode (Simplified to prevent browser negotiation timeouts)
     constraints = {
         "video": {
-            "facingMode": st.session_state.camera_facing,
-            # Set default resolution/fps constraints for smoother performance
-            "width": {"ideal": 640},
-            "height": {"ideal": 480},
-            "frameRate": {"ideal": 20}
+            "facingMode": st.session_state.camera_facing
         },
         "audio": False
     }
