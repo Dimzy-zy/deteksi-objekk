@@ -91,15 +91,24 @@ def show_detect_video(detector):
                     orientation="h",
                     title="Aktivitas Objek Terdeteksi (Frekuensi Frame)",
                     labels={"Frekuensi Kemunculan": "Frekuensi Terdeteksi (Frame)", "Objek": "Kelas Objek"},
-                    color_discrete_sequence=["#4A5A78"] # Soft Navy
+                    color_discrete_sequence=["black"] # Changed to black
                 )
                 
                 fig.update_layout(
                     paper_bgcolor="rgba(0,0,0,0)",
                     plot_bgcolor="rgba(0,0,0,0)",
-                    font_color="#2C3547",
-                    xaxis=dict(showgrid=True, gridcolor="#D8BFA0"),
-                    yaxis=dict(showgrid=False)
+                    font_color="black",
+                    xaxis=dict(
+                        showgrid=True, 
+                        gridcolor="#D8BFA0",
+                        tickfont=dict(color="black"),
+                        title=dict(font=dict(color="black"))
+                    ),
+                    yaxis=dict(
+                        showgrid=False,
+                        tickfont=dict(color="black"),
+                        title=dict(font=dict(color="black"))
+                    )
                 )
                 
                 st.plotly_chart(fig, use_container_width=True)
